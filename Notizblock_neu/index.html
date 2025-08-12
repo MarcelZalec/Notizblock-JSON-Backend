@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notiz Block</title>
+
+    <script src="scripts/funkionen_zum_zusammanfassen.js"></script>
+    <script src="scripts/templates.js"></script>
+    <script src="scripts/S&L-from-LS.js"></script>
+    <script src="scripts/db_comunication.js"></script>
+    <script src="script.js"></script>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style/standart.css">
+    <link rel="stylesheet" href="style/editpopUp.css">
+</head>
+<body onload="init(); return false">
+    <h1>Meine Notitzen</h1>
+
+    <div class="noteInput">
+        <div class="inputStyle">
+            <input type="text" class="noteTitle" id="inputTitle" placeholder="Titel...">
+            <textarea class="inputField" id="inputNote" placeholder="Notiz einfügen..."></textarea>
+        </div>
+        <div class="button_design">
+            <button onclick="addNote(); return false">Hinzufügen</button>
+            <button onclick="showTrashArea()">Papierkorb</button>
+        </div>
+    </div>
+
+    <div class="savedNotesDesign" id="savedNotes"></div>
+    <div class="deletedNotesArea d-none" id="deletedNotes">
+        <div class="trashHead">
+            <h2>Papierkorb</h2>
+            <button onclick="hideTrashArea()">X</button>
+        </div>
+        <div class="deletedNotesAreaDesign" id="deletedNotes1"></div>
+    </div>
+    <div id="editPopUpCont" class="popUp-bg d-none" onclick="hidePopUp()">
+        <div id="editPopUp" onclick="stopEvent(event)" class="mainPopUp">
+            
+        </div>
+    </div>
+</body>
+</html>

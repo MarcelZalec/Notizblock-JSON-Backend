@@ -1,0 +1,206 @@
+body {
+    background-color: rgba(0, 0, 0, 0.9);
+    height: 100%;
+    margin: 50px;
+    color: white;
+}
+
+h1 {
+    display: flex;
+    justify-content: center;
+    text-decoration: underline;
+}
+
+.inputStyle {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.noteInput{
+    display: flex;
+    justify-content: center;
+}
+
+.noteTitle {
+    padding-right: 2px;
+    width: 450px;
+    background-color: rgba(0, 0, 0, 0.822);
+    border-radius: 4px;
+    height: 30px;
+    color: rgb(255, 255, 255, 0.6);
+    margin-bottom: 15px;
+}
+
+.titleUnderline {
+    text-align: center;
+    padding-bottom: 8px;
+    margin-bottom: 24px;
+    box-shadow: 0px 4px 2px -2px rgba(0, 0, 0, 0.1);
+}
+
+.inputField{
+    padding-right: 2px;
+    width: 450px;
+    /* margin-right: 10px; */
+    background-color: rgba(0, 0, 0, 0.822);
+    /* border: 0px; */
+    border-radius: 4px;
+    height: 300px;
+    color: rgb(255, 255, 255, 0.6);
+}
+
+.noteInput button{
+    background-color: slategray;
+    border: 0px;
+    border-radius: 4px;
+    margin-left: 20px;
+    height: 30px;
+    margin-top: 20px;
+}
+
+.button_design {
+    display: flex;
+    flex-direction: column;
+}
+
+.noteInput button:hover{
+    background-color: aqua;
+}
+
+.note {
+    display: flex;
+    flex-direction: column;
+    background-color: rgba(255, 255, 255, 0.8);
+    border-radius: 15px;
+    color: rgba(0, 0, 0, 0.7);
+    width: fit-content;
+    max-width: 500px;
+    min-width: 120px;
+    height: fit-content;
+    margin-bottom: 24px;
+    padding: 16px 16px 0px 16px;
+    /* word-wrap: break-word; */
+    white-space: pre-wrap;
+    margin: 20px 20px 0px 0px;
+}
+
+.savedNotesDesign {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+.delete{
+    display: flex;
+    justify-content: end;
+    padding: 16px 0px 0px 0px;
+}
+
+.delete img {
+    width: 20px;
+    mix-blend-mode: color-burn;
+}
+
+.delete img:hover, .delete div:hover {
+    cursor: pointer;
+    filter: drop-shadow(0px 0px 2px rgba(255, 255, 255, 0.5));
+}
+
+.dialog-bg {
+    background-color: rgba(0, 0, 0, 0.7);
+    z-index: 999;
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    top: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.trashHead {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 30px 0px 50px;
+    width: 100%;
+}
+
+.trashHead button {
+    display: flex;
+    justify-content: end;
+    align-items: start;
+    color: rgba(28, 223, 38, 0.9);
+    height: 20px;
+}
+
+.buttonTrash {
+    display: flex;
+    justify-content: end;
+}
+
+.deletedNotesArea {
+    width: 75vw;
+    height: 100%;
+    position: fixed;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgb(14, 13, 13, 1);
+    border-radius: 15px 0 0 15px;
+    z-index: 99;
+    transition: all 225ms ease-in;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.deletedNotesAreaDesign {
+    display: flex;
+    padding: 0px 20px 0px 20px;
+    flex-direction: column;
+}
+
+.dialog {
+    height: 50vh;
+    width: 50vw;
+    background-color: rgba(0, 0, 0, 0.5);
+    border: 1px solid lightgrey;
+    border-radius: 10px;
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.d-none {
+    display: none;
+}
+
+@media (max-width: 620px) {
+    .noteInput {
+        flex-direction: column;
+        justify-content: center;
+    }
+
+    .noteTitle {
+        width: auto;
+    }
+
+    .inputField {
+        width: auto;
+        height: 200px;
+    }
+
+    .noteInput button {
+        margin-left: 0px;
+    }
+
+    .trashHead {
+        justify-content: space-around;
+        gap: 5%;
+        padding: 16px 5% 0px 5%;
+    }
+
+    .deletedNotesAreaDesign {
+        flex-direction: column;
+    }
+}

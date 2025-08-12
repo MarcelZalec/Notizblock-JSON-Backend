@@ -1,0 +1,11 @@
+/* | * | für globale Style */
+
+*{
+    box-sizing: border-box;
+    margin: 0px;
+    scroll-behavior: smooth;
+}
+
+.d-none {
+    display: none !important;
+}
